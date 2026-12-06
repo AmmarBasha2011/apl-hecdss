@@ -1,0 +1,20 @@
+{
+  "name": "hecdss",
+  "package": "hecdss",
+  "version": "1.0.0",
+  "title": "مكتبة hecdss — مكتبة hecdss للغة APL للغة APL",
+  "description": "مكتبة hecdss للغة APL. كلمات عربية للغة APL تلف حزمة hecdss.",
+  "entry": "hecdss_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hecdss"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hecdss"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hecdss"
+}
