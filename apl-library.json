@@ -3,7 +3,7 @@
  "package": "hecdss",
  "version": "1.0.0",
  "title": "مكتبة hecdss للغة APL",
- "description": "مكتبة hecdss للغة APL. كلمات عربية للغة APL تلف حزمة hecdss.",
+ "description": "قراءة قواعد بيانات HEC-DSS الهندسية بأسماء عربية: المصفوفات والبيانات المزدوجة.",
  "entry": "hecdss_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
